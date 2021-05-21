@@ -51,3 +51,40 @@ Relays are used to provide time delay functions. They are used to time the delay
 Active infrared sensors both emit and detect infrared radiation. When an object comes close to the sensor, the infrared light from the LED reflects off of the object and is detected by the receiver. Active IR sensors act as proximity sensors, and they are commonly used in obstacle detection systems (such as in robots).
 
 ***
+# Existing solutions
+## Hand Gesture Controlled Robot using Arduino
+In this project, we have designed a simple Hand Gesture Controlled Robot using Arduino. This Hand Gesture Controlled Robot is based on Arduino Nano, MPU6050, RF Transmitter-Receiver Pair and L293D Motor Driver. Even though the title says it as a Hand Gestured Controlled Robot, technically this robot is controlled by the tilt of the hand.
+https://www.electronicshub.org/hand-gesture-controlled-robot/
+## Gesture Controlled Robot with Wireless Camera Monitoring
+An automated robot has been developed which works according to your hand gesture. The robot moves wirelessly according to palm gesture. The RF module is working on the frequency of 433 MHz and has a range of 50-80 meters. This robot can be upgraded to detect human life in earthquake and landslide by implementing the sensor accordingly. It can also be upgraded to bomb detecting robot as it has robotic arm it can also lift the bomb. GPS system can be added to the robot by the help of which its location can be tracked.
+https://www.ijert.org/research/gesture-controlled-robot-with-wireless-camera-monitoring-IJERTV6IS030419.pdf
+## Accelerometer Based Gesture Controlled Robot
+In this project, a robotized robot has been produced which works as indicated by your hand gesture. The robot moves remotely as indicated by palm gesture. The RF module is chipping away at the recurrence of 433 MHz and has a scope of 50-80 meters. This robot can be moved up to identify human life in seismic tremor and avalanche by actualizing the sensor as needs be. It can likewise be moved up to bomb identifying robot as it has automated arm it can likewise lift the bomb. GPS framework can be added to the robot by the assistance of which its area can be followed. The significant favorable position of this framework over different frameworks is that it gives constant palm gesture acknowledgment, prompting a successful and common method for controlling robots. Extra preferred standpoint - numerous existing framework have utilized Bluetooth remote control which is supplanted by RF modules in this report, and because of which the range has been improved.
+http://www.ijetajournal.org/volume-5/issue-2/IJETA-V5I2P34.pdf
+
+***
+
+# References
+[1] Swetha N, Design and Implementation of Accelerometer based Robot motion and Speed control with Obstacle detection. IJSERT, volume 3, issue 2, pp 749-755, March2013.
+
+[2] Rohan Sheoran et al., A Study of Hand Gesture Technique to Communicate with a Robot. IJERT, Vol. 4 Issue 01, pp. 12-13, January-2015.
+
+[3] Bonny Varghese; B. Thilagavathi, Design and Wireless Control of Anthropomorphic Robotic Arm. 978-1-4799- 6818-3/15/$31.00©2015 IEEE.
+
+[4] Diksha Goyal; Dr. S.P.S. Saini, Accelerometer Based Hand Gesture Controlled Wheelchair. IJET, volume 4, issue 2, pp 15-20, june-2013.
+
+[5] Rahul Ranjan Singh et al., Wireless Controlled Robot Movement System Designed using Microcontroller. IJETT, volume 32, issue 5, pp 204-207, February 2016.
+
+[6] Premangshu Chanda, PallabKanti Mukherjee, SubrataModak, AsokeNath, “Gesture Controlled Robot using Arduino and Android”, IJARCSSE, Volume 6, Issue 6, June 2016.
+
+[7] P.V.Patil, M.B.Shete, T.M.Padalkar, “Wireless Hand Gesture Robot using Accelerometer, Volume: 03 Issue: 04 , Apr-2016. 
+
+[8] Saurabh A. Khajone, Dr. S. W. Mohod, V.M.Harne “Implementation of a Wireless Gesture Controlled Robotic Arm” in IJIRCCE Vol. 3, Issue 1, January 2015. 
+
+[9] Vivek Bhojak, Girish Kumar Solanki, Sonu Daultani “Gesture Controlled Mobile Robotic Arm Using Accelerometer” in IJIRSET Vol. 4, Issue 6, June 2015.
+ 
+[10] SwarnaPrabha Jena, Sworaj Kumar Nayak, Saroj Kumar Sahoo, Sibu Ranjan Sahoo, Saraswata Dash, Sunil Kumar Sahoo ,“Accelerometer Based Gesture Controlled Robot Using Aurdino” IJESRT.
+ 
+[11] Archika Setia, Surbhi Mittal, Padmini Nigam,Shalini Singh, Surendra Gangwar “Hand Gesture Recognition Based Robot Using Accelerometer Sensor” in IJAREEIE in Vol. 4, Issue 5, May 2015
+
+https://create.arduino.cc/projecthub/raunak-oberai/gesture-control-robot-ff1307?ref=tag&ref_id=gesture&offset=4
