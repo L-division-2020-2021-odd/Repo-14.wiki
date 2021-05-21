@@ -16,6 +16,8 @@
 The function of the accelerometer is simple: to sense the orientation of the wrist. The accelerometer measures acceleration including the acceleration due to gravity 'g' as well. Thus we can use the accelerometer to sense the orientation of the wrist by measuring the component of 'g' in any particular axis of ADXL335. Due to tilt of hand, the X and/or Y axis' angle with vertical changes and hence a component of 'g' acceleration acts upon them as well which can be measured and thus indicates the orientation of the hand.
 The ADXL335 can measure up to 3g of acceleration and is interfaced with Arduino by connecting it's axis pins to Analog pins of Arduino. The accelerometer outputs voltage values proportional to acceleration.
 In this project, Accelerometer is connected to Arduino Nano and is attached to the palm. The ADXL335 outputs voltage in range from 0 to Vcc (Applied voltage usually 3.3V) and is read by Arduino's Analog pins. Thus for the user, we get a value in range from 0 to 1024 (10-bit ADC). The different orientation yields a different analog value for each axis which is then mapped to different robot movements.
+![Accelerometer](https://hackster.imgix.net/uploads/attachments/470073/image_euXPKWPL7h.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
 ## Transmitter and receiver
 The function of RF module is simple: to transmit command data from wrist Arduino Nano to the motor controlling Arduino Uno. The RF module uses Radio waves at 433hz frequency and thus the name RF-433. They use Amplitude Modulation to send data, but not getting into much technicalities and keeping things simple, they will be used to transmit command to the robot, that is: move forward, backward, right or left. And in case of no data, stand still. They work well up to 10 meter range.
 
@@ -30,26 +32,50 @@ Digital Pin Command (When HIGH)
 12 Right
 We will digital Write the digital pins as HIGH based upon the input from ADXL335 to perform the required motion.
 
+![Transmitter circuit](https://hackster.imgix.net/uploads/attachments/470083/image_vdCnIGR7A9.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
 Receiver circuit:
 The receiver circuit is completely similar to the transmitter circuit as shown, but instead of data pins going as output from Arduino, in this case they will be read as inputs to take in the command for Arduino Uno and run the motors as required:
 To simplify, you can connect the LED in series at pin 17 with a 1K resistor instead of the complex circuit as shown to indicate proper connection with transmitter.
+
+![Receiver circuit](https://hackster.imgix.net/uploads/attachments/470087/image_NMnBGhCuM9.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
 ## Arduino UNO
 The ATmega328 is one kind of single-chip microcontroller formed with Atmel within the megaAVR family. The architecture of this Arduino Uno is a customized Harvard architecture with 8 bit RISC processor core. Other boards of Arduino Uno include Arduino Pro Mini, Arduino Nano, Arduino Due, Arduino Mega, and Arduino Leonardo. Arduino Uno can detect the surroundings from the input. Here the input is a variety of sensors and these can affect its surroundings through controlling motors, lights, other actuators, etc. The ATmega328 microcontroller on the Arduino board can be programmed with the help of an Arduino programming language and the IDE (Integrated Development Environment). Arduino projects can communicate by software while running on a PC.
 8-bit ATmega328P microcontroller. It has different components like serial communication, crystal oscillator, the voltage regulator for supporting the microcontroller. This board includes a USB connection, digital I/O pins-14, analog i/p pins-6, a power-barrel jack, a reset button, and an ICSP header.
+
+![Arduino UNO](https://components101.com/asset/sites/default/files/components/Arduino-Uno-Board.jpg)
+
 ## DC motor and DC gear motor
 DC motors are the most simple motors to use. They can reach a high rotational speed that is dependent on the input voltage. However, it can not handle the position as one would with a servomotor or a stepper motor. Finally, to change the torque of a DC motor, it is necessary that to use gearbox.
 The 12V Namiki DC gear-motor is a powerful motor to drive the position control system.It comes with the photoelectric encoder output, planetary gear reducer and 80:1 gear ratio, which provide 120 rpm with 12VDC rated voltage. The specification of the motor. To compute counts per revolution of the gearbox output, multiply the gear ratio by 8.
+
+![DC gear motor](https://5.imimg.com/data5/YQ/BF/MY-6366772/dc-gear-motor-1000-rpm-12v-5kg-500x500.jpg)
+![DC motor](https://islproducts.com/wp-content/uploads/inside-dc-motor.png)
+
 ## Motor driver IC
 A motor driver is a small Current Amplifier whose function is to take a low-current control signal and then turn it into a higher-current signal that can drive a motor. The L293D is a typical Motor Driver which can drive 2 DC motors simultaneously. The L293D IC receives signals from the microprocessor and transmits the relative signal to the motors. It has two voltage pins, one of which is used to draw current for the working of the L293D and the other is used to apply voltage to the motors.
+
+![Motor driver IC](https://www.roboelements.com/wp-content/uploads/2017/08/L293D-Motor-Driver-IC-H-Bridge-DC-Motor-Driver-IC.jpg)
+
 ## Stepper motor
 Stepper motor is a brushless DC motor that rotates in steps. This is very useful because it can be precisely positioned without any feedback sensor, which represents an open-loop controller. The stepper motor consists of a rotor that is generally a permanent magnet and it is surrounded by the windings of the stator. As we activate the windings step by step in a particular order and let a current flow through them they will magnetize the stator and make electromagnetic poles respectively that will cause propulsion to the motor. So that’ the basic working principle of the stepper motors.
+![Stepper motor](https://cdn-reichelt.de/bilder/web/xxl_ws/A300/ACT_17HS4417.png)
+
 ## Jumper wires
 Jumper cables is a smaller and more bendable corrugated cable which is used to connect antennas and other components to network cabling. Jumper wires are used for making connections between items on your breadboard and your Arduino's header pins.
+
+![Jumper wires](https://images-na.ssl-images-amazon.com/images/I/81iaEqYHO2L._SL1500_.jpg)
+
 ## Relays
 Relays are used to provide time delay functions. They are used to time the delay open and delay close of contacts. Relays are used to control high voltage circuits with the help of low voltage signals. Similarly they are used to control high current circuits with the help of low current signals.
+
+![Relays](https://www.futureelectronics.com/medias/sys_master/root/8882829918238/headerEMECHrelaysautomotive-704x396-M.jpg)
 ## IR sensor
 Active infrared sensors both emit and detect infrared radiation. When an object comes close to the sensor, the infrared light from the LED reflects off of the object and is detected by the receiver. Active IR sensors act as proximity sensors, and they are commonly used in obstacle detection systems (such as in robots).
 
+![IR sensor](https://components101.com/asset/sites/default/files/inline-images/IR-Sensor-Module-Brief_0.png)
 ***
 # Existing solutions
 ## Hand Gesture Controlled Robot using Arduino
