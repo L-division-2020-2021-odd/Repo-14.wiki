@@ -1,4 +1,4 @@
-# Marphological Chart
+# Morphological Chart
 |Funtion|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|Mean 6|
 |-------|------|------|------|------|------|------|
 |Placing wiper|With holder|With zig-zag tool|Robotic arm|With x-y plotter|With magnets|
