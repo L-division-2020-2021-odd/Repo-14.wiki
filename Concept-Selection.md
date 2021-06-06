@@ -19,3 +19,28 @@
 |Score(+)||45||36||
 |Score(-)||0||0|||
 |Total||45|0|36||
+
+## Justification
+|Design No.|Objective|Score allocated|Justification for the score|
+|----------|---------|---------------|---------------------------|
+|1|Safety|9|It is light weight and doesnot break the window|
+| |Ease of use|16|It cleans the window throught| 
+| |Portability|14|It is easy to carry to any place|
+| |Use of standard parts|0|The standard parts used are similar|
+| |Cost|6|It is less cost|
+| |    ||
+| |    ||
+| |    ||
+|2|Safety|datum|       -        |
+| |Ease of use|datum|       -        | 
+| |Portability|datum|       -        |
+| |Use of standard parts|datum|       -        |
+| |Cost|datum|       -        |
+| |    ||
+| |    ||
+| |    ||
+|3|Safety|9| It is light weight and it doesnt break the glass window|
+| |Ease of use|8|It cleans the window better| 
+| |Portability|7|It is portable|
+| |Use of standard parts|0|The standard parts used are similar|
+| |Cost|12|The cost is too less|
