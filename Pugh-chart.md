@@ -1,4 +1,4 @@
-# Task-1 Assign weights to the objectives
+# Weights to the objectives
 
 |Objectives|Weights|
 |----------|-------|
@@ -8,14 +8,14 @@
 |Use of standard parts|7|
 |Cost|6|
 
-## Task-2 Write Pugh chart for the 4 alternative designs shown in figures
+## Pugh chart 
 |Design Objectives|Weights|Design-1|Design-2|Design-3|Design-4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|9|1(+)|Datum|1(+)|
-|Ease of use|8|2(+)|Datum|1(+)|
-|Portability|7|2(+)|Datum|1(+)|
+|Safety|9|+|Datum|+|
+|Ease of use|8|++|Datum|+|
+|Portability|7|++|Datum|+|
 |Use of standard parts|7|0|Datum|0|
-|Cost|6|1(+)|Datum|2(+)|
+|Cost|6|+|Datum|++|
 |Score(+)||45||36||
 |Score(-)||0||0|||
-|Total||45||36||
+|Total||45|0|36||
