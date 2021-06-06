@@ -1,4 +1,4 @@
-## Weights to the objectives
+# Weights to the objectives
 
 |Objectives|Weights|
 |----------|-------|
@@ -8,7 +8,7 @@
 |Use of standard parts|7|
 |Cost|6|
 
-## Pugh chart 
+# Pugh chart 
 |Design Objectives|Weights|Design-1|Design-2|Design-3|Design-4|
 |-----------------|-------|--------|--------|--------|--------|
 |Safety|9|+|Datum|+|
@@ -20,7 +20,7 @@
 |Score(-)||0||0|||
 |Total||45|0|36||
 
-## Justification
+# Justification
 |Design No.|Objective|Score allocated|Justification for the score|
 |----------|---------|---------------|---------------------------|
 |1|Safety|9|It is light weight and doesnot break the window|
@@ -44,3 +44,6 @@
 | |Portability|7|It is portable|
 | |Use of standard parts|0|The standard parts used are similar|
 | |Cost|12|The cost is too less|
+
+# Selected design drawing
+![](file:///C:/Users/hp/Downloads/New%20doc%2006-Jun-2021%2012.25%20PM.jpg)
