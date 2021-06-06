@@ -46,4 +46,4 @@
 | |Cost|12|The cost is too less|
 
 # Selected design drawing
-![](file:///C:/Users/hp/Downloads/New%20doc%2006-Jun-2021%2012.25%20PM.jpg)
+![selected design](https://1.bp.blogspot.com/-SA7oDZAfTSY/YLyao9fW9uI/AAAAAAAAABU/dn3Elp_qUR0ChljKrLMFqNxPUtsZuWdMQCLcBGAsYHQ/w481-h354/cocept%2Bdesign.jpeg)
