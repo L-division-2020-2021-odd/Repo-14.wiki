@@ -14,7 +14,7 @@
 |10|Continuous supply of water by using motor|
 |11|Power on the machine|
 |12|Speed controller|
-|13|Clean the windows|
+|13|Clean the window|
 |14|Moving hand up and down|
 |15|Sending signals|
 |16|Moving clockwise and anticlockwise|
