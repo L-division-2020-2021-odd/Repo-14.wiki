@@ -1,4 +1,4 @@
-# Weights to the objectives
+## Weights to the objectives
 
 |Objectives|Weights|
 |----------|-------|
