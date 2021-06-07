@@ -1,1 +1,5 @@
-Welcome to the Repo-14 wiki!
+|*S NO*|*TEAM MEMBERS*| *USN* |
+|-----|------------|-----|
+|*1*|*VARUN*|*01FE20BCS149*|
+|*2*|*SANSKRUTI V S*|*01FE20BEC123*|
+|*3*|*VEERESH*|*01FE20BEC211*|
