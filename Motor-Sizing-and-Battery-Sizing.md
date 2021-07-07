@@ -29,7 +29,7 @@ Therefore we need 3.36 Kgcm motor which is equivalent to 30 rpm motor of 12 v.
 |total||			320 mah|
 required mah= number of hours* total capacity
 
-so we need it for **2 hours **
+so we need it for ** 2 hours **
 
 so required mah= 2*320 => 640 mah
 
