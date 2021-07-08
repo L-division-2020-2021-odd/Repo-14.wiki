@@ -22,15 +22,18 @@ so 3.36/1= 3.36 Kg-cm.
 Therefore we need 3.36 Kgcm motor which is equivalent to 30 rpm motor of 12 v.
 
 # Battery sizing
-|component|capacity|quantity|total capacity|
-|---------|--------|--------|--------------|
-|Motors for wiping|	300	|1|	300 mah|
-|led|	20|	1|	20 mah|
-|total||			320 mah|
+|component|capacity|voltage|quantity|total capacity|
+|---------|--------|-------|--------|--------------|
+|Motors for wiping|	300	|5v|1|	300 mah|
+|led|	20|3v|	1|	20 mah|
+|Arduino UNO|100mA|5v|1|100mah|
+|Flex sensor| 100mA|5v|2|200mah|
+5v Total= 600mah.
+3v total= 20mah
 required mah= number of hours* total capacity
 
 so we need it for ** 2 hours **
 
-so required mah= 2*320 => 640 mah
-
+so required mah 5V= 2*600=> 1200 mah
+mah 3v= 2*20= 40mah
 Therefore we require around 640 mah ,12 v battery to run our bot for 2 hours
