@@ -1,3 +1,33 @@
+# Calculating the weight of the bot:
+
+Volume of base  = base * height * width = 150 * 150 * 12 = 270,000 mm^3 = 0.00027 m^3
+
+
+Volume of stand  = base * height * width =  50 * 20 * 150 = 150,000 mm^3 = 0.00015 m^3
+
+
+Volume of holder = base * height * width = 50 * 100 * 10  = 50,000 mm^3 = 0.00005 m^3
+
+Volume of nylon of rod = pi * radius * radius * height = 3.142 * 25 * 25 * 150 = 294,375 mm^3 = 0.000294375 m^3
+
+Volume of squeeze = base * height * width = 50 * 100 * 10 = 50,000 mm^3 = 0.00005 m^3
+
+Total mass of base, holder, stand = (density of foam board) * (volume of base + volume of stand + volume of holder)
+ 
+                                  = 50 * ( 0.00027 + 0.00015 + 0.00005) =  0.00292 Kg
+
+Total mass of nylon rod = (density of nylon) * (volume of nylon rod) = 1150 * 0.000294375 =  0.33853125 Kg
+Total mass of squeeze = ( density of rubber) * ( volume of squeeze) =  1522 * 0.00005 = 0.0761 Kg
+
+Total mass of bot = Total mass of base, holder, stand + Total mass of nylon rod + Total mass of squeeze
+
+                  =  0.00292 +  0.33853125 +  0.0761 = 
+
+
+
+
+
+
 # Motor Sizing
 Our bot is around 2kg (W).
 
