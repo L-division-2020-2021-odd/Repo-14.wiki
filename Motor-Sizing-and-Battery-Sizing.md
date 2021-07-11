@@ -57,20 +57,20 @@ Torque=F*D/2
 
 T=0.4578*1.4
 
-T=1.28 Kg-cm.
+T= 0.64092 Kg-cm.
 
-therefore total torque = 1.28 Kg-cm.
+therefore total torque = 0.64092 Kg-cm.
 
 we are using 1 motors for wiping so divide the torque by 1.
 
 so 1.28/1=1.28 Kg-cm.
 
-Therefore we need 3.36 Kgcm motor which is equivalent to 30 rpm motor of 12 v.
+Therefore we need 3.36 Kg cm motor which is equivalent to 30 rpm motor of 12 v.
 
 # Battery sizing
 |component|Maximum current|operating voltage|
 |---------|--------|-------|
-| 1 DC motor|	300mA	|5v|
+| 1 DC motor|	650mA	|12v|
 | 1 led|	20mA|3v|	
 | 1 Arduino UNO|100mA|5v|
 | 2 Flex sensor| 200mA|5v|
@@ -81,8 +81,9 @@ FOS= 1.2
 
 After multiplying FOS we get,
 
-5V- 0.72A
+5V- 0.36A
 
+12V - 0.78A
 
 3V- 0.024A
 
@@ -91,6 +92,8 @@ so we need it for 2 hours
 Therefore the battery capacities which we require will be,
 
 
-5V- 1.44Ah
+12V - 1.56Ah
+
+5V- 0.72Ah
 
 3V- 0.048 Ah
