@@ -23,7 +23,7 @@ weight of squeeze = ( density of rubber) * ( volume of squeeze) =  1.522 * 50 = 
 
 Weight of fibre holder = (density of fibre) * ( volume of fibre holder) = 3.9 * 106.042 = 413.5638 gm
 
-weight of nuts= 10 * 1.123 = 12.3 gm
+weight of nuts= 10 * 1.23 = 12.3 gm
 
 weight of bolts = 10 * 1.23 = 12.3 gm
 
