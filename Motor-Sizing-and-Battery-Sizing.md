@@ -70,7 +70,7 @@ Therefore we need 0.64092 Kg cm motor which is equivalent to 150 rpm motor of 12
 # Battery sizing
 |component|Maximum current|operating voltage|
 |---------|--------|-------|
-| 1 DC motor|	650mA	|12v|
+| 1 DC motor|	330mA	|12v|
 | 1 led|	20mA|3v|	
 | 1 Arduino UNO|100mA|5v|
 | 2 Flex sensor| 200mA|5v|
