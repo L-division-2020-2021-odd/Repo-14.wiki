@@ -63,9 +63,9 @@ therefore total torque = 0.64092 Kg-cm.
 
 we are using 1 motors for wiping so divide the torque by 1.
 
-so 1.28/1=1.28 Kg-cm.
+so 0.64092/1=0.64092 Kg-cm.
 
-Therefore we need 3.36 Kg cm motor which is equivalent to 30 rpm motor of 12 v.
+Therefore we need 0.64092 Kg cm motor which is equivalent to 150 rpm motor of 12 v.
 
 # Battery sizing
 |component|Maximum current|operating voltage|
