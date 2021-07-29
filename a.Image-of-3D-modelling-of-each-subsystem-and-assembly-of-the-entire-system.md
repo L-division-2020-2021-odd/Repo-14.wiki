@@ -15,6 +15,11 @@
 ## Sub system 3 - Water supply and Cleaning
 ![Autodesk Inventor Professional 2022 07-07-2021 18_48_43 (2)](https://user-images.githubusercontent.com/83571533/124766538-a5646880-df54-11eb-92e7-49ecffc0981c.png)
 
+# 1. 3D modelling
+
+![assembly](https://user-images.githubusercontent.com/83571533/127474073-24ec0553-d3d7-4bd8-a623-8e618976a5dc.png)
+
+
 
 # 2.Sub system wise Flow chart
 ## Sub system 1 - Hand Movement
