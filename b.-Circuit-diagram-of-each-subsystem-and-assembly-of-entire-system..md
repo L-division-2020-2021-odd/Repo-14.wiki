@@ -1,4 +1,4 @@
-# # 3.Sub system wise circuit diagram
+# # Sub system wise circuit diagram
 ## Sub system 1 - Hand Movement
 ![Untitled - Google Chrome 07-07-2021 18_40_51 (2)](https://user-images.githubusercontent.com/83571533/124767858-ce392d80-df55-11eb-8421-a0e262a4f9d1.png)
 
