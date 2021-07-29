@@ -8,6 +8,9 @@ https://drive.google.com/file/d/10U2Rskua4__IDiA-oChCKm1A-hRsHibi/view?usp=shari
 
 https://drive.google.com/file/d/1hlmYXP-7sOojxCavRl5JidnyJYtLUn9C/view?usp=sharing
 
+https://drive.google.com/file/d/1yJdp1wcl4CZp722Nc3kko4c0IXfxUgSZ/view?usp=sharing
+
+https://drive.google.com/file/d/1DTWocdNhB_3pAVSm2XHiEZXshiOLkSiL/view?usp=sharing
 
 
 # Attachment of assembly file
